@@ -1,0 +1,20 @@
+.DS_Store
+*.zip
+
+# Thingiverse 第三方原檔 (README 註明下載連結, 不 commit)
+Beyblade Metal Fight Parts/
+Beyblade Stadium/
+Beyblade Performance Tip/
+
+# Godot 編輯器暫存
+BeybladeSim/.godot/
+BeybladeSim/.import/
+BeybladeSim/export.cfg
+BeybladeSim/export_presets.cfg
+
+# IDE
+.vscode/
+.idea/
+
+# CLAUDE 工作暫存
+.claude/
